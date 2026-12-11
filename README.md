@@ -1,46 +1,87 @@
-# Hi, I'm César 👋
+<div align="center">
 
-**Computer Science Student | Networking & IT Infrastructure**
+# César Romeo
 
-Computer Science student at Hochschule Niederrhein, Germany, with a strong interest in network engineering and enterprise IT infrastructure.
+### Computer Science Student · Networking & IT Infrastructure
 
-I build and document hands-on networking labs using Cisco IOS and Cisco Packet Tracer, focusing on network configuration, segmentation, connectivity testing and troubleshooting.
+Hochschule Niederrhein · North Rhine-Westphalia, Germany
 
-Currently completing **CCNA: Introduction to Networks** training and looking for Werkstudent and entry-level opportunities in networking and IT infrastructure in Germany.
+![Focus](https://img.shields.io/badge/Focus-Network_Engineering-2563EB?style=flat-square&logo=cisco&logoColor=white)
+![Training](https://img.shields.io/badge/CCNA_ITN-In_Progress-64748B?style=flat-square)
+![Availability](https://img.shields.io/badge/Open_to_Work-Werkstudent_%7C_Junior-16825D?style=flat-square)
 
-## Technical Skills
+[Projects](#-featured-projects) · [Technical skills](#-technical-skills) · [Education](#-education--training)
 
-- **Networking:** IPv4, IPv6, subnetting, routing, switching, VLANs and 802.1Q trunking
-- **Network administration:** Cisco IOS, SSH and device configuration
-- **Tools:** Cisco Packet Tracer
-- **Troubleshooting:** Connectivity verification and systematic network diagnostics
+</div>
 
-## Featured Projects
+---
 
-| Project | Description |
-| --- | --- |
-| [Networking Lab 01](https://github.com/CesarRomeo/networking-lab-01) | Network fundamentals, IP addressing and secure remote access. |
-| [Networking Lab 02](https://github.com/CesarRomeo/networking-lab-02) | IPv4/IPv6 dual-stack addressing, router configuration and connectivity verification. |
-| [Networking Lab 03](https://github.com/CesarRomeo/networking-lab-03) | VLAN segmentation, 802.1Q trunking and inter-VLAN routing using router-on-a-stick. |
+## 👋 About me
 
-## Education & Training
+I'm a Computer Science student at Hochschule Niederrhein with a strong interest in **network engineering and enterprise IT infrastructure**.
 
-- **Hochschule Niederrhein** · Computer Science
-- **Cisco Networking Academy** · CCNA: Introduction to Networks (in progress)
+I build and document hands-on networking labs with Cisco IOS and Packet Tracer, focusing on network configuration, segmentation, secure device administration and troubleshooting. I'm currently completing Cisco's **CCNA: Introduction to Networks** course.
 
-## Languages
+## 🛠 Technical skills
 
-| Language | Proficiency |
-| --- | --- |
-| Spanish | Native |
-| German | C1 – Advanced |
-| English | B2 – Upper intermediate |
+<div align="center">
 
-## Career Interests
+![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-086F83?style=for-the-badge&logo=cisco&logoColor=white)
+![IPv4](https://img.shields.io/badge/IPv4-2563EB?style=for-the-badge)
+![IPv6](https://img.shields.io/badge/IPv6-2563EB?style=for-the-badge)
 
-- Network Engineering
-- IT Infrastructure
-- Network Operations
-- Enterprise Networking
+![Routing](https://img.shields.io/badge/Routing-334155?style=for-the-badge)
+![Switching](https://img.shields.io/badge/Switching-334155?style=for-the-badge)
+![VLANs](https://img.shields.io/badge/VLANs-334155?style=for-the-badge)
+![SSH](https://img.shields.io/badge/SSH-334155?style=for-the-badge)
 
-**Open to Werkstudent and entry-level opportunities in Germany.**
+</div>
+
+| Area | Practical skills |
+| :--- | :--- |
+| **Network fundamentals** | IPv4/IPv6 addressing, subnetting, connectivity verification |
+| **Routing & switching** | Router and switch configuration, VLANs, 802.1Q trunking, inter-VLAN routing |
+| **Network administration** | Cisco IOS, SSH, secure remote access |
+| **Troubleshooting** | Connectivity testing and network diagnostics |
+
+## 📂 Featured projects
+
+A growing collection of hands-on Cisco networking labs, from basic device configuration to segmented networks.
+
+| Lab | Project | Key concepts |
+| :---: | :--- | :--- |
+| `01` | [**Network Fundamentals**](https://github.com/CesarRomeo/networking-lab-01) | IP addressing · Device configuration · SSH |
+| `02` | [**IPv4 & IPv6 Networking**](https://github.com/CesarRomeo/networking-lab-02) | Dual-stack networking · Routing · Connectivity testing |
+| `03` | [**VLANs & Inter-VLAN Routing**](https://github.com/CesarRomeo/networking-lab-03) | VLAN segmentation · 802.1Q trunks · Router-on-a-stick |
+
+[**Explore all repositories →**](https://github.com/CesarRomeo?tab=repositories)
+
+## 🎓 Education & training
+
+| Institution | Programme / training |
+| :--- | :--- |
+| **Hochschule Niederrhein** | Computer Science |
+| **Cisco Networking Academy** | CCNA: Introduction to Networks · *In progress* |
+
+## 🌍 Languages
+
+![Spanish](https://img.shields.io/badge/Spanish-Native-2563EB?style=flat-square)
+![German](https://img.shields.io/badge/German-C1-2563EB?style=flat-square)
+![English](https://img.shields.io/badge/English-B2-2563EB?style=flat-square)
+
+## 💼 Career interests
+
+Open to **Werkstudent and entry-level opportunities in Germany** in:
+
+- Network Engineering / Netzwerktechnik
+- IT Infrastructure / IT-Infrastruktur
+- Network Operations / Netzwerkbetrieb
+
+---
+
+<div align="center">
+
+**Building practical skills, one network at a time.**
+
+</div>
